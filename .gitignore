@@ -1,0 +1,5 @@
+# Power BI and Office temporary files
+*.tmp
+*.bak
+~$*
+
